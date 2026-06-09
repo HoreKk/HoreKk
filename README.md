@@ -2,9 +2,7 @@
 
 # Antoine Lelong
 
-**Senior Fullstack & Data Developer · Numéricité**
-
-*Building product-grade web apps and data pipelines for 5+ years*
+**Fullstack & Data Developer @ Numéricité**
 
 [![Twitter](https://img.shields.io/badge/X-%23000000.svg?style=flat&logo=x&logoColor=white)](https://twitter.com/HoreK0)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antoine-lelong-510027199)
@@ -15,28 +13,21 @@
 
 ## About
 
-I'm a **Senior Fullstack & Data Developer** at [Numéricité](https://www.numericite.eu), where I've spent the last 5 years building and scaling web applications from frontend to data pipelines.
+I've been at [Numéricité](https://www.numericite.eu) for 5 years, mostly building web apps for the French public sector. Started out doing React frontends, drifted into backend work with Node and Python, and these days I spend a lot of time elbow-deep in data pipelines — ELK, Metabase, that kind of thing. Turns out debugging a Logstash config at 9am is character-building.
 
-My journey started on the **frontend** with React, grew into **fullstack** development with Node and Python backends, and has now expanded into **data engineering** — integrating ELK Stack, Metabase, and modern data visualization workflows.
-
-Beyond writing code, I'm invested in team growth through **peer programming** and thorough **code reviews**. I believe great software is built by great teams.
+I like pair programming and I take code reviews seriously, probably more than my colleagues would prefer.
 
 ---
 
-## 🔭 Featured Project — Postgame
+## 🔭 What I'm building — Postgame
 
-> *Letterboxd, but for esport. Rate the plays, not just the players.*
+> Letterboxd, but for esport.
 
-**[post-game.xyz](https://www.post-game.xyz)** — A community platform for **League of Legends** fans to log, rate, and discuss competitive matches and performances. Think match diaries, pro game breakdowns, and community power rankings — all in one place.
+**[post-game.xyz](https://www.post-game.xyz)** — I watch a lot of competitive League of Legends, and I got tired of tracking matches and hot takes across spreadsheets and Discord threads. So I'm building the tool I wanted: log matches, rate performances, write reviews, argue about power rankings.
 
-Built by a fan, for fans. Because the esport scene deserves better tooling than a spreadsheet and a Discord thread.
+Starting with LoL, but the idea works for any esport.
 
-| | |
-|---|---|
-| **Concept** | Social logging platform for esport, inspired by Letterboxd |
-| **MVP scope** | League of Legends competitive matches & community reviews |
-| **Stack** | Next.js · Hono · Drizzle · oRPC · TanStack · Turborepo |
-| **Status** | 🚧 In active development |
+Stack: Next.js · Hono · Drizzle · oRPC · TanStack · Turborepo — currently 🚧 in active development, which is a polite way of saying half the features live in my head.
 
 ---
 
@@ -45,7 +36,6 @@ Built by a fan, for fans. Because the esport scene deserves better tooling than 
 *The logos that bring joy every time the build passes.*
 
 ### Languages & Frameworks
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/SAWARATSUKI/KawaiiLogos/main/TypeScript/png/TypeScript.png" height="80" alt="TypeScript" title="TypeScript" />
   &nbsp;&nbsp;
@@ -59,13 +49,11 @@ Built by a fan, for fans. Because the esport scene deserves better tooling than 
 </p>
 
 ### Styling & Infrastructure
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/andregans/code_logotype/main/Github%20Logotype.png" height="80" alt="GitHub" title="GitHub" />
 </p>
 
 ### Ecosystem & Tooling
-
 <p align="center">
   <img alt="Vite" src="https://raw.githubusercontent.com/andregans/code_logotype/refs/heads/main/Vite.png" height="65" />
   &nbsp;
@@ -82,14 +70,14 @@ Built by a fan, for fans. Because the esport scene deserves better tooling than 
 
 ## Beyond the Code
 
-- 🏀 Die-hard **San Antonio Spurs** fan — Wemby is real and the era has started
-- 🎮 **T1** on League (Faker the GOOAT 🐐) and a close follower of the **CS** competitive scene
-- 📚 Big 3 *One Piece, Hunter x Hunter, and Dragon Ball*.
+- 🏀 Spurs fan. Yes, even through the tanking years. Wemby makes it all worth it.
+- 🎮 T1 on League (Faker, the GOAT, no debate accepted) and I keep an eye on the CS scene too
+- 📚 My Big 3: *One Piece*, *Hunter x Hunter*, *Dragon Ball* — and yes, the shelf at home is running out of space
 
 ---
 
 <div align="center">
 
-*Open to interesting collabs — feel free to reach out.*
+*Open to interesting collabs — DMs open.*
 
 </div>
