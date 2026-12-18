@@ -1,4 +1,4 @@
-Fullstack & data developer at [Numéricité](https://www.numericite.eu) for 6 years, building web apps for the French public sector.
+Fullstack developer at [Numéricité](https://www.numericite.eu) for 6 years, building web apps for the French public sector.
 
 ## Building
 
